@@ -1,0 +1,7 @@
+# History files
+.zsh_history
+*_history
+
+# Local secrets or envs
+.env
+secret.zsh
